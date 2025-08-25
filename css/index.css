@@ -1,0 +1,72 @@
+.dest{
+    height: 300px;
+    display: flex;
+    justify-content: center; /*alinha itens verticalmente*/
+    align-items: center; /*alinha itens horizontalmente*/
+    background-image: url("../images/banner.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-size: 2vw; /*tamanho da fonte em relação a largura da tela*/
+    text-align: center;
+    text-shadow: 1px 1px 1px #ffffff;
+    font-weight: bold;
+}
+
+section{
+    padding:20px;
+    margin: 40px 0;
+    background: radial-gradient(circle, #95d871,#447a06);
+    border-radius: 8px;
+}
+
+
+
+section .msn{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+section .msn img{
+    width: 40%;
+    height: auto;
+}
+
+section h2{
+    text-align: center;
+    border-bottom: 2px solid #000000;
+    font-family: var(--font-secundaria);
+}
+
+section p, ul{
+    font-size: 17pt;
+    font-family: var(--font-secundaria);
+}
+
+@media screen and (max-width: 992px){ /*aplica a responsividade quando o width ter até 992 pixels*/
+    main{
+        width: 100%;;
+    }
+    .dest{
+        /*display: none; esconde o banner*/
+        height:auto;
+    }
+    section .msn{
+        flex-direction: column;
+    }
+    section .msn img{
+        width: 70%;
+    }
+    section p, ul{
+        font-size: 15pt;
+        font-family: var(--font-secundaria);
+    }
+
+    header{
+        padding: 10px;
+        flex-direction: column;
+        font-size: 10pt;
+        text-align: center;
+    }
+}

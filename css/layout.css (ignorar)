@@ -1,0 +1,73 @@
+
+*{
+    margin: 1;
+    padding:6;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* aqui trabalhamos com tags */
+body{
+    background-color:rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+header{
+    background-color:rgb(95, 173, 6);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    background-color: #2e7d32;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    color:#a0ffa5;
+    text-decoration: navy;
+    padding: 10px;
+    font-weight: bold;
+}
+
+main{
+    width: 90%;
+    max-width: 1000px; 
+    margin: 20px auto; /*1º altura, 2º largura*/
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+section{
+    margin: 20px 0;
+    padding: 20px;
+    background: #e8f5e9;
+    border-radius: 5px;
+}
+
+footer{
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* aqui trabalhamos com classes */
+.dest{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
